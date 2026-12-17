@@ -81,6 +81,10 @@
     <mediatype>application/pdf</mediatype>
   </provides>
   <releases>
+    <release version="9.3.9" date="2026-12-17">
+      <url type="details">https://github.com/Euro-Office/DesktopEditors/releases/tag/v9.3.9</url>
+      <description></description>
+    </release>
     <release version="9.3.8-0" date="2026-11-14"/>
     <release version="9.3.6-0" date="2026-10-22"/>
     <release version="9.3.5-2" date="2026-10-09"/>
