@@ -66,8 +66,8 @@ modules:
       - install -Dm644 ${FLATPAK_ID}.metainfo.xml -t /app/share/metainfo/
     sources:
       - type: archive
-        url: https://github.com/Euro-Office/DesktopEditors/releases/download/v9.3.9/euro-office-euro-office-9.3.9-0-x86_64.tar.xz
-        sha256: 7ebb29f307801ee7ce9169d9e0befd41a56736e2829085258bd217a071716332
+        url: https://github.com/Euro-Office/DesktopEditors/releases/download/v9.3.10/euro-office-euro-office-9.3.10-0-x86_64.tar.xz
+        sha256: 6a44983e7c27c8be40c9b6d7abe55baffa92fae80ffa27e37d83b03b04b322b6
         strip-components: 0
         only-arches:
           - x86_64
@@ -78,8 +78,8 @@ modules:
           url-query: .assets[] | select(.name=="euro-office-euro-office-" + $version + "-0-x86_64.tar.xz") | .browser_download_url
 
       - type: archive
-        url: https://github.com/Euro-Office/DesktopEditors/releases/download/v9.3.9/euro-office-euro-office-9.3.9-0-aarch64.tar.xz
-        sha256: 5b12e04546e0f3d87f0474fc13b0f27a45fd86dec214ddc9c3b54e75b9338867
+        url: https://github.com/Euro-Office/DesktopEditors/releases/download/v9.3.10/euro-office-euro-office-9.3.10-0-aarch64.tar.xz
+        sha256: 3ef0dfd323c0a277e63e01546f55f23d93b7ec203e3606ed4c698f7af3c63d9f
         strip-components: 0
         only-arches:
           - aarch64
