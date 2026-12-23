@@ -2,11 +2,14 @@
 <component type="desktop-application">
   <id>nl.euro_office.desktopeditors</id>
   <name>Euro-Office</name>
+  <name xml:lang="et">Euro-Office</name>
   <summary>Edit documents, spreadsheets, presentations and PDFs</summary>
+  <summary xml:lang="et">Muuda tekstidokumente, arvutustabeleid, esitlusi ja PDF-faile</summary>
   <metadata_license>CC0-1.0</metadata_license>
   <project_license>AGPL-3.0-only AND CC-BY-SA-4.0</project_license>
   <developer id="nl.euro-office">
     <name>Euro-Office</name>
+    <name xml:lang="et">Euro-Office</name>
   </developer>
   <url type="homepage">https://github.com/Euro-Office/DesktopEditors</url>
   <url type="bugtracker">https://github.com/Euro-Office/DesktopEditors/issues</url>
@@ -15,38 +18,52 @@
     <p>Euro-Office is a free office suite for text documents, spreadsheets, presentations and PDFs.
       It opens and writes Office Open XML (.docx, .xlsx, .pptx) and OpenDocument files,
       and it edits documents stored on the computer without an Internet connection.</p>
+    <p xml:lang="et">Euro-Office on tasuta ja vaba kontoritarkvara, millega saad lugeda ja muuta tekstidokumente, arvutustabeleid, esitlusi ja PDF-faile. Ta oskab avada ja salvestada Office Open XML-i (.docx, .xlsx, .pptx) ja OpenDocument'i vormingus faile ning muudetud faile saad salvestada oma arvutisse ja internetiühendus pole vajalik.</p>
     <p>The editors can access Documents and Downloads directly. Open a file from your file manager
       to share it through the document portal. Settings and the document cache stay in the application's
       private directory. Printing uses CUPS.</p>
+    <p xml:lang="et">Muutmisvaadetel on otseligipääs dokumentide ja allalaaditud failide kaustadele. Ava fail oma failihaldurist ja saad seda dokumendiportaali kaudu jagada. Seadistused ja dokumentide vahemälu jäävad rakenduse privaatsesse kausta. Trükkimiseks on kasutusel CUPS.</p>
     <p>Offline help requires a separate upstream download, which this package does not include.</p>
+    <p xml:lang="et">Võrguühendust mittevajav abiteave eeldab eraldi paketi paigaldamist, mis selles paketis ei leidu (saadaval arendajatelt).</p>
     <p>Optional permissions:</p>
+    <p xml:lang="et">Täiendavad mittekohustuslikud õigused:</p>
     <ul>
       <li>Connect to a document server:
         <code>flatpak override --user --share=network nl.euro_office.desktopeditors</code>
       </li>
+      <li xml:lang="et">Ühendamiseks dokumendiserveri kasuta käsku:
+        <code>flatpak override --user --share=network nl.euro_office.desktopeditors</code></li>
       <li>Give the editors direct access to an additional folder by replacing /path/to/folder with its path:
         <code>flatpak override --user --filesystem=/path/to/folder nl.euro_office.desktopeditors</code>
       </li>
+      <li xml:lang="et">Saad rakendusele anda ligipääsu täiendavatesse kaustadesse, selleks asenda /path/to/folder sinu soovitud asukohaga:
+        <code>flatpak override --user --filesystem=/path/to/folder nl.euro_office.desktopeditors</code></li>
       <li>Reset user overrides:
         <code>flatpak override --user --reset nl.euro_office.desktopeditors</code>
       </li>
+      <li xml:lang="et">Kasutaja poolt lisatud eiramised saad lähtestada käsuga:
+        <code>flatpak override --user --reset nl.euro_office.desktopeditors</code></li>
     </ul>
   </description>
   <screenshots>
     <screenshot type="default">
       <caption>Editing a sample document</caption>
+      <caption xml:lang="et">Näidisdokumendi muutmisvaade</caption>
       <image>https://euro-office.nl/assets/screens/document.webp</image>
     </screenshot>
     <screenshot>
       <caption>Editing a sample spreadsheet</caption>
+      <caption xml:lang="et">Näidisarvutustabeli muutmisvaade</caption>
       <image>https://euro-office.nl/assets/screens/spreadsheet.webp</image>
     </screenshot>
     <screenshot>
       <caption>Editing a sample presentation</caption>
+      <caption xml:lang="et">Näidisesitluse muutmisvaade</caption>
       <image>https://euro-office.nl/assets/screens/presentation.webp</image>
     </screenshot>
     <screenshot>
       <caption>Editing a sample pdf</caption>
+      <caption xml:lang="et">Näidis PDF-faili muutmisvaade</caption>
       <image>https://euro-office.nl/assets/screens/pdf.webp</image>
     </screenshot>
   </screenshots>
@@ -64,6 +81,22 @@
     <keyword>xlsx</keyword>
     <keyword>pptx</keyword>
     <keyword>odt</keyword>
+    <keyword xml:lang="et">kontoritarkvara</keyword>
+    <keyword xml:lang="et">tarbetarkvara</keyword>
+    <keyword xml:lang="et">tekstidokument</keyword>
+    <keyword xml:lang="et">arvutustabel</keyword>
+    <keyword xml:lang="et">esitlus</keyword>
+    <keyword xml:lang="et">PDF-fail</keyword>
+    <keyword xml:lang="et">pdf</keyword>
+    <keyword xml:lang="et">docx</keyword>
+    <keyword xml:lang="et">xlsx</keyword>
+    <keyword xml:lang="et">pptx</keyword>
+    <keyword xml:lang="et">odt</keyword>
+    <keyword xml:lang="et">ods</keyword>
+    <keyword xml:lang="et">odp</keyword>
+    <keyword xml:lang="et">word</keyword>
+    <keyword xml:lang="et">excel</keyword>
+    <keyword xml:lang="et">opendocument</keyword>
   </keywords>
   <content_rating type="oars-1.1"/>
   <recommends>
